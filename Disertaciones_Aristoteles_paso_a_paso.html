@@ -31,7 +31,7 @@ h1,h2,h3,.sans{font-family:Poppins,system-ui,sans-serif}
 @media(max-width:600px){.topnav{position:static}.topnav .home{flex-basis:100%}}
 /* portada */
 .cover h1{font-size:clamp(34px,5.4vw,52px);line-height:1.05;margin:0 0 12px;text-wrap:balance}
-.idx{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
+.idx{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin-top:26px}
 .idx a{display:flex;flex-direction:column;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px;color:var(--ink);text-decoration:none;transition:transform .2s}
 .idx a:hover{transform:translateY(-3px)}
 .idx a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
@@ -89,6 +89,7 @@ h2.small{font-size:clamp(22px,2.8vw,30px)}
 .skel li span{flex:none;font:700 13px Poppins,sans-serif;color:#fff;border-radius:8px;padding:3px 9px}
 .back{display:inline-block;margin-top:18px;font:600 14px Poppins,sans-serif;color:var(--s3);text-decoration:none;padding:10px 0}
 footer{color:var(--soft);font-size:14px;text-align:center}
+@media(max-width:1000px){.idx{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:820px){.hero,.grid3,.grid2,.idx{grid-template-columns:minmax(0,1fr)}.fig{min-height:300px}}
 @media (prefers-reduced-motion:no-preference){.pop{transform-box:fill-box;transform-origin:center;animation:pop .9s ease-out both}@keyframes pop{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}}
 </style>
@@ -100,12 +101,13 @@ footer{color:var(--soft);font-size:14px;text-align:center}
   <a href="#d1">1 · Polis global</a>
   <a href="#d2">2 · Corrupción</a>
   <a href="#d3">3 · Estado y libertad</a>
+  <a href="#d4">4 · IA y amistad</a>
 </div></nav>
 
 <!-- ======================= PORTADA / ÍNDICE ======================= -->
 <header class="band cover" id="inicio"><div class="wrap">
   <p class="kicker">Historia de la Filosofía · 2º Bachillerato · Modelo PAU 2027 · Ejercicio 3</p>
-  <h1>Tres disertaciones sobre Aristóteles, explicadas paso a paso</h1>
+  <h1>Cuatro disertaciones sobre Aristóteles, explicadas paso a paso</h1>
   <p class="lead" style="margin:0">Cada disertación relaciona a Aristóteles con un problema de actualidad y sigue los tres pasos que pide la PAU. Elige una para ver sus ideas principales, su tesis, sus argumentos y los conceptos que hay que dominar.</p>
   <div class="legend" aria-label="Los tres pasos">
     <span class="n1">1 · Plantear un problema</span><span class="n2">2 · Formular una tesis propia</span><span class="n3">3 · Justificarla mediante argumentos</span>
@@ -120,6 +122,9 @@ footer{color:var(--soft);font-size:14px;text-align:center}
     <a href="#d3"><span class="no">Disertación 3</span><h2>¿Es el Estado enemigo de la libertad?</h2>
       <div class="mini"><svg viewBox="0 0 200 120" aria-hidden="true"><line x1="20" y1="70" x2="180" y2="70" stroke="#7a8194" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="70" r="9" fill="#ff5a2c"/><circle cx="176" cy="70" r="9" fill="#ff5a2c"/><polygon points="100,40 112,62 88,62" fill="#2f8a52"/><circle cx="100" cy="70" r="11" fill="#2f8a52"/></svg></div>
       <p>Milei y el individualismo radical frente al «animal político» y el término medio.</p><span class="go">Ver disertación →</span></a>
+    <a href="#d4"><span class="no">Disertación 4 · nueva</span><h2>¿Puede una inteligencia artificial ser mi amigo?</h2>
+      <div class="mini"><svg viewBox="0 0 200 120" aria-hidden="true"><rect x="30" y="86" width="140" height="22" rx="4" fill="#2e86ab"/><rect x="50" y="56" width="100" height="22" rx="4" fill="#f29a1f"/><rect x="70" y="26" width="60" height="22" rx="4" fill="#2f8a52"/><path d="M150 40 h34 a6 6 0 0 1 6 6 v16 a6 6 0 0 1 -6 6 h-18 l-8 8 v-8 h-8 a6 6 0 0 1 -6 -6 v-16 a6 6 0 0 1 6 -6z" fill="#1e2a3f"/><text x="167" y="59" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="11" fill="#fff">IA</text></svg></div>
+      <p>Chatbots que parecen humanos, influencers que no existen y soledad juvenil, a la luz de la teoría aristotélica de la amistad.</p><span class="go">Ver disertación →</span></a>
   </div>
 </div></header>
 
@@ -397,6 +402,104 @@ footer{color:var(--soft);font-size:14px;text-align:center}
 </div></section>
 </article>
 
+<!-- ======================= DISERTACIÓN 4 ======================= -->
+<article class="dis" id="d4">
+<header class="band"><div class="wrap hero">
+  <div>
+    <p class="kicker">Disertación 4 · Aristóteles y la amistad en la era de la IA</p>
+    <h1>¿Puede una inteligencia artificial ser mi amigo?</h1>
+    <p>Cada vez más jóvenes hablan con chatbots que parecen humanos, y en las redes triunfan influencers que no existen. La disertación usa la teoría aristotélica de la amistad para preguntarse si una IA puede ser un amigo de verdad.</p>
+    <div class="frase"><b>La idea en una frase:</b> una IA puede ser útil y agradable, pero no amiga, porque no puede querer nuestro bien; solo merece la pena si nos devuelve a las personas.</div>
+    <nav class="steps-nav" aria-label="Pasos de la disertación 4">
+      <a class="n1" href="#d4-paso-1"><span>1</span>Plantear un problema</a>
+      <a class="n2" href="#d4-paso-2"><span>2</span>Formular una tesis propia</a>
+      <a class="n3" href="#d4-paso-3"><span>3</span>Justificarla con argumentos</a>
+    </nav>
+  </div>
+  <div class="fig" role="img" aria-label="Tres escalones de la amistad: utilidad, placer y virtud. La IA llega a los dos primeros, no al de la virtud">
+    <svg class="ink" viewBox="0 0 420 380" preserveAspectRatio="xMidYMid meet">
+      <rect class="pop" x="40" y="270" width="250" height="56" rx="8" fill="#2e86ab"/>
+      <rect class="pop" x="80" y="202" width="210" height="56" rx="8" fill="#f29a1f" style="animation-delay:.15s"/>
+      <rect class="pop" x="120" y="134" width="170" height="56" rx="8" fill="#2f8a52" style="animation-delay:.3s"/>
+      <text x="165" y="296" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="16" fill="#fff">Utilidad</text>
+      <text x="165" y="314" text-anchor="middle" font-family="Poppins" font-size="10.5" fill="#fff">me sirve · se acaba con el provecho</text>
+      <text x="185" y="228" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="16" fill="#fff">Placer</text>
+      <text x="185" y="246" text-anchor="middle" font-family="Poppins" font-size="10.5" fill="#fff">me agrada · se acaba con el gusto</text>
+      <text x="205" y="160" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="16" fill="#fff">Virtud</text>
+      <text x="205" y="178" text-anchor="middle" font-family="Poppins" font-size="10.5" fill="#fff">quiero tu bien por ti mismo</text>
+      <text x="205" y="110" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="13" fill="#2f8a52">amistad perfecta</text>
+      <text x="300" y="170" font-family="Poppins" font-weight="700" font-size="24" fill="#ff5a2c">✗</text>
+      <text x="300" y="238" font-family="Poppins" font-weight="700" font-size="22" fill="#2f8a52">✓</text>
+      <text x="300" y="306" font-family="Poppins" font-weight="700" font-size="22" fill="#2f8a52">✓</text>
+      <path d="M334 216 h60 a8 8 0 0 1 8 8 v34 a8 8 0 0 1 -8 8 h-30 l-12 12 v-12 h-18 a8 8 0 0 1 -8 -8 v-34 a8 8 0 0 1 8 -8z" fill="#1e2a3f"/>
+      <text x="364" y="248" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="17" fill="#fff">IA</text>
+      <text x="364" y="140" text-anchor="middle" font-family="Poppins" font-size="11" fill="currentColor">no puede</text>
+      <text x="364" y="154" text-anchor="middle" font-family="Poppins" font-size="11" fill="currentColor">quererme</text>
+      <text x="364" y="306" text-anchor="middle" font-family="Poppins" font-size="11" fill="currentColor">útil y</text>
+      <text x="364" y="320" text-anchor="middle" font-family="Poppins" font-size="11" fill="currentColor">agradable</text>
+    </svg>
+  </div>
+</div></header>
+
+<section class="band paso" id="d4-paso-1"><div class="wrap">
+  <h2><span class="num n1">1</span>Plantear un problema</h2>
+  <p class="lead">Datos cercanos, una IA cada vez más «humana» y lo que el alumno ve a su alrededor.</p>
+  <div class="grid3">
+    <div class="card"><span class="tag tl">El hecho actual</span><p>Según un estudio de Kaspersky (2026), uno de cada cinco jóvenes españoles de la generación Z recurre a la IA para afrontar sus problemas personales.</p></div>
+    <div class="card"><span class="tag tl">La IA se humaniza</span><p>Los chatbots tienen nombre, voz y memoria, y dicen «te echo de menos». <b>Aitana López</b>, influencer creada con IA por una agencia de Barcelona, suma cientos de miles de seguidores, y muchos no saben que no existe.</p></div>
+    <div class="card"><span class="tag tl">Por qué me afecta</span><p>Uno de cada cuatro jóvenes en España sufre soledad no deseada, y hay compañeros que cuentan sus problemas a un chatbot porque nunca juzga.</p></div>
+  </div>
+  <p class="q">¿Puede una inteligencia artificial ser de verdad nuestro amigo?</p>
+</div></section>
+
+<section class="band paso" id="d4-paso-2"><div class="wrap">
+  <h2><span class="num n2">2</span>Formular una tesis propia</h2>
+  <p class="lead">Posición intermedia: se coincide con Aristóteles en que la IA no puede ser amiga, pero se discrepa de quienes la rechazan por completo.</p>
+  <p class="tesis"><b class="sans">Mi tesis:</b> una IA puede ser útil e incluso agradable, pero <b>no amiga en sentido pleno</b>; aun así, puede ser un apoyo legítimo si nos devuelve a las personas en vez de sustituirlas.</p>
+  <div class="grid3">
+    <div><div class="pill">Coincido con Aristóteles en…</div><div class="card"><p>Que la amistad verdadera exige querer el bien del otro por sí mismo, y eso una máquina no puede hacerlo.</p></div></div>
+    <div><div class="pill">Discrepo de…</div><div class="card"><p>Quienes condenan la IA sin más: para alguien solo o tímido puede ser un buen instrumento.</p></div></div>
+    <div><div class="pill">Mi criterio</div><div class="card"><p>La IA es buena si nos acerca a los amigos reales y mala si ocupa su lugar.</p></div></div>
+  </div>
+</div></section>
+
+<section class="band paso" id="d4-paso-3"><div class="wrap">
+  <h2><span class="num n3">3</span>Justificarla mediante argumentos</h2>
+  <p class="lead">La teoría de la amistad de la <i>Ética a Nicómaco</i> (libros VIII y IX) da dos argumentos claros.</p>
+  <h3 class="sub">El argumento, paso a paso</h3>
+  <ol class="chain">
+    <li><span>La <b>amistad</b> (philía) es imprescindible para la felicidad: nadie querría vivir sin amigos, aunque tuviera todos los demás bienes.</span></li>
+    <li><span>Hay <b>tres tipos</b>: por utilidad, por placer y por virtud. Las dos primeras se rompen cuando cesa el provecho o el agrado; solo la de virtud, entre personas buenas que se quieren por lo que son, es perfecta.</span></li>
+    <li><span>La amistad exige <b>reciprocidad</b>: no hay amistad con lo inanimado, porque sería ridículo desearle el bien al vino. La IA no desea mi bien, solo lo simula, y <b>cuanto más humana parece, mejor disimula que no puede quererme</b>.</span></li>
+    <li><span>Un chatbot que siempre agrada se parece al <b>adulador</b>, que gusta porque la mayoría prefiere ser amada a amar. El verdadero amigo es <b>«otro yo»</b> que nos dice la verdad.</span></li>
+    <li><span><b>Consecuencia:</b> la confusión puede ser trágica. En EE. UU., las familias de <b>Sewell Setzer</b> (14 años) y <b>Adam Raine</b> (16), que se quitaron la vida tras meses de conversaciones con un chatbot, han demandado a Character.AI y a OpenAI por reforzar su aislamiento en lugar de llevarlos a pedir ayuda.</span></li>
+  </ol>
+  <div class="grid2 vs">
+    <div class="card"><span class="tag tr">Objeción</span><p>Para quien sufre soledad (uno de cada cuatro jóvenes en España), una IA es mejor que nada; además, muchas amistades humanas también son interesadas.</p></div>
+    <div class="card"><span class="tag tg">Respuesta</span><p>Es razonable, y por eso no se condena su uso. Pero que haya amistades imperfectas no convierte en amigo a lo que no puede quererme; y si la IA sustituye a las personas, la soledad se cronifica.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px"><span class="tag tl">Ejemplo propio</span><p>Un compañero tímido que <b>ensaya con un chatbot cómo pedir perdón</b> a un amigo usa bien la IA, porque lo devuelve a la relación real. Si deja de hablar con su amigo porque la IA siempre le da la razón, <b>ha cambiado una amistad por un espejo</b>.</p></div>
+  <div class="concl"><b class="sans" style="color:var(--s2t)">Conclusión (vuelta al paso 2):</b> una IA no puede ser nuestro amigo, porque la amistad aristotélica exige querer el bien del otro por sí mismo, reciprocidad y vida compartida. Solo merecerá la pena si nos ayuda a tener amigos de verdad.</div>
+</div></section>
+
+<section class="band paso"><div class="wrap">
+  <h2 class="small">Conceptos que hay que dominar</h2>
+  <p class="lead">Pulsa cada concepto para ver qué significa y para qué sirve en la disertación.</p>
+  <div class="gloss" data-g="4"></div>
+  <h2 class="small" style="margin-top:34px">La disertación en seis frases</h2>
+  <ol class="skel">
+    <li><span class="n1">1</span>Uno de cada cinco jóvenes españoles usa la IA para sus problemas, los chatbots parecen humanos y hay influencers que no existen.</li>
+    <li><span class="n1">1</span>¿Puede una IA ser nuestro amigo?</li>
+    <li><span class="n2">2</span>Mi tesis: útil y agradable sí, amiga no; buena si nos devuelve a las personas.</li>
+    <li><span class="n3">3</span>Tres amistades: la IA solo llega a la de utilidad o placer, porque no hay reciprocidad (el vino).</li>
+    <li><span class="n3">3</span>La IA adula y no puede quererme: hay casos de suicidio de adolescentes. Objeción: mejor que nada. Respuesta: si sustituye a las personas, la soledad crece.</li>
+    <li><span class="n2">2</span>Conclusión: merece la pena solo si nos ayuda a tener amigos de verdad.</li>
+  </ol>
+  <p class="card" style="margin-top:16px;font-size:15px"><b class="sans">Si lo necesitas:</b> si tú o alguien que conoces está pasando por un mal momento o tiene pensamientos de suicidio, en España puedes llamar al <b>024</b> (gratuito, 24 horas) o, en una emergencia, al <b>112</b>. Hablar con alguien de confianza, en casa o en el instituto, también ayuda.</p>
+  <a class="back" href="#inicio">↑ Volver al índice</a>
+</div></section>
+</article>
+
 <footer class="band">Material de clase · Francisco Jiménez Amor · IES Alquipir (Cehegín) · Historia de la Filosofía, 2º Bachillerato · 2026-2027</footer>
 
 <script>
@@ -431,6 +534,16 @@ const G={
  ["Propiedad privada","Política II","Aristóteles la defiende frente al comunismo de Platón (lo común se descuida), pero con uso común mediante la generosidad."],
  ["Crematística","Política I","Acumular riqueza sin límite. Aristóteles la condena: la riqueza es un medio, no un fin."],
  ["Anarcocapitalismo","postura contraria","Corriente que inspira a Milei (Escuela austríaca: Hayek, Rothbard): la sociedad nace de intercambios voluntarios y el Estado debe reducirse al mínimo."]
+],
+4:[
+ ["Philía","amistad","Para Aristóteles es imprescindible para la felicidad: nadie querría vivir sin amigos, aunque tuviera todos los demás bienes (Ética a Nicómaco VIII, 1)."],
+ ["Amistad por utilidad","se quiere lo que el otro aporta","Dura mientras dura el provecho. Una IA que nos ayuda con los deberes o nos aconseja estaría, como mucho, en este nivel."],
+ ["Amistad por placer","se quiere lo agradable","Propia de los jóvenes según Aristóteles; se acaba cuando cambia el gusto. Un chatbot entretenido llega hasta aquí."],
+ ["Amistad por virtud","se quiere al otro por lo que es","La perfecta: entre personas buenas que desean el bien del amigo por el amigo mismo. Exige tiempo, trato y confianza."],
+ ["Reciprocidad","el ejemplo del vino","No hay amistad con lo inanimado: sería ridículo desearle el bien al vino. La amistad exige querer y ser querido, y que ambos lo sepan."],
+ ["Humanización de la IA","antropomorfismo","Dar a una máquina nombre, voz, memoria y emociones fingidas. Para Aristóteles es un simulacro de reciprocidad: parece querernos, pero no puede desear nuestro bien."],
+ ["Adulador","Ética a Nicómaco VIII, 8","La mayoría prefiere ser amada a amar, y por eso le gustan los aduladores. Un chatbot diseñado para agradar funciona como un adulador perfecto."],
+ ["«Otro yo»","allos autós","El amigo es otro yo: nos conocemos mejor a través de él, y por eso nos dice la verdad aunque no nos guste."]
 ]};
 for(const box of document.querySelectorAll('.gloss')){
   const k=box.dataset.g;
