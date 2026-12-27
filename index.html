@@ -440,6 +440,7 @@ body::after {
   border-bottom: 1px solid var(--border-light);
 }
 .files-section:first-child { margin-top: 0; }
+.files-empty { color: var(--accent-deep); opacity: .6; font-style: italic; margin: 0; }
 
 .file-item {
   background: var(--bg-card);
@@ -1121,12 +1122,12 @@ const authors = [
     icon: "✝️",
     image: "santo_tomas.jpg",
     files: [
-      { name: "Análisis del Texto Santo Tomás 2026", path: "Análisis del Texto Santo Tomás 2026.pdf" },
-      { name: "Contextualización de Santo Tomás de Aquino. Platón y Aristóteles", path: "Contextualización de Santo Tomás de Aquino. Platón y Aristóteles.pdf" },
-      { name: "Contextualización filosófica de Santo Tomás Otros autores", path: "Contextualización filosófica de Santo Tomás Otros autores.pdf" },
-      { name: "Disertaciones Santo Tomás 2026", path: "Disertaciones Santo Tomás 2026.pdf" },
-      { name: "Las vías y su estructura lógica 2026", path: "Las vías y su estructura lógica 2026.pdf" },
-      { name: "Texto Santo Tomás PAU 2025", path: "Texto Santo Tomás PAU 2025.pdf" },
+      { section: "Análisis del texto", name: "Análisis del Texto Santo Tomás 2026", path: "Análisis del Texto Santo Tomás 2026.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización de Santo Tomás de Aquino. Platón y Aristóteles", path: "Contextualización de Santo Tomás de Aquino. Platón y Aristóteles.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización filosófica de Santo Tomás Otros autores", path: "Contextualización filosófica de Santo Tomás Otros autores.pdf" },
+      { section: "Disertaciones", name: "Disertaciones Santo Tomás 2026", path: "Disertaciones Santo Tomás 2026.pdf" },
+      { section: "Tema", name: "Las vías y su estructura lógica 2026", path: "Las vías y su estructura lógica 2026.pdf" },
+      { section: "Análisis del texto", name: "Texto Santo Tomás PAU 2025", path: "Texto Santo Tomás PAU 2025.pdf" },
     ]
   },
   {
@@ -1136,14 +1137,14 @@ const authors = [
     icon: "🧠",
     image: "https://upload.wikimedia.org/wikipedia/commons/7/73/Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg",
     files: [
-      { name: "Análisis del texto de Descartes Terminado", path: "Análisis del texto de Descartes Terminado.pdf" },
-      { name: "Análisis del Texto Descartes 2026 claude", path: "Análisis del Texto Descartes 2026 claude.pdf" },
-      { name: "Contextualización 2026 subrayado", path: "Contextualización 2026 subraayado.pdf" },
-      { name: "Contextualización 2026", path: "Contextualización 2026.pdf" },
-      { name: "Disertación de Descartes", path: "Disertación de Descartes.pdf" },
-      { name: "Resumen Tema Descartes El cogito y el criterio de verdad", path: "Resumen Tema Descartes El cogito y el criterio de verdad.pdf" },
-      { name: "Síntesis del análisis del texto de Descartes", path: "SÍNTESIS DEL ANÁLISIS DEL TEXTO DE DESCARTES.pdf" },
-      { name: "Síntesis exhaustiva Descartes El cogito y el criterio de verdad", path: "Síntesis exhaustiva Descartes El cogito y el criterio de verdad..pdf" },
+      { section: "Análisis del texto", name: "Análisis del texto de Descartes Terminado", path: "Análisis del texto de Descartes Terminado.pdf" },
+      { section: "Análisis del texto", name: "Análisis del Texto Descartes 2026 claude", path: "Análisis del Texto Descartes 2026 claude.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización 2026 subrayado", path: "Contextualización 2026 subraayado.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización 2026", path: "Contextualización 2026.pdf" },
+      { section: "Disertaciones", name: "Disertación de Descartes", path: "Disertación de Descartes.pdf" },
+      { section: "Tema", name: "Resumen Tema Descartes El cogito y el criterio de verdad", path: "Resumen Tema Descartes El cogito y el criterio de verdad.pdf" },
+      { section: "Análisis del texto", name: "Síntesis del análisis del texto de Descartes", path: "SÍNTESIS DEL ANÁLISIS DEL TEXTO DE DESCARTES.pdf" },
+      { section: "Tema", name: "Síntesis exhaustiva Descartes El cogito y el criterio de verdad", path: "Síntesis exhaustiva Descartes El cogito y el criterio de verdad..pdf" },
     ]
   },
   {
@@ -1153,11 +1154,11 @@ const authors = [
     icon: "🔍",
     image: "https://upload.wikimedia.org/wikipedia/commons/e/ea/Painting_of_David_Hume.jpg",
     files: [
-      { name: "Análisis del texto de Hume 2026", path: "Análisis del texto de Hume 2026.pdf" },
-      { name: "Contextualización Hume 2025 José Rafael profesor en prácticas", path: "Contextualización Hume 2025 José Rafael profesor en prácticas.pdf" },
-      { name: "Disertación Síndrome de Bonnet a través del microscopio de Hume", path: "Disertación Síndrome de Bonnet a través del microscopio de Hume.pdf" },
-      { name: "Hume 2025 Tema ampliado", path: "Hume 2025 Tema ampliado.pdf" },
-      { name: "Hume 2025 Tema resumido en 2 folios", path: "Hume 2025 Tema resumido en 2 folios.pdf" },
+      { section: "Análisis del texto", name: "Análisis del texto de Hume 2026", path: "Análisis del texto de Hume 2026.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización Hume 2025 José Rafael profesor en prácticas", path: "Contextualización Hume 2025 José Rafael profesor en prácticas.pdf" },
+      { section: "Disertaciones", name: "Disertación Síndrome de Bonnet a través del microscopio de Hume", path: "Disertación Síndrome de Bonnet a través del microscopio de Hume.pdf" },
+      { section: "Tema", name: "Hume 2025 Tema ampliado", path: "Hume 2025 Tema ampliado.pdf" },
+      { section: "Tema", name: "Hume 2025 Tema resumido en 2 folios", path: "Hume 2025 Tema resumido en 2 folios.pdf" },
     ]
   },
   {
@@ -1167,12 +1168,12 @@ const authors = [
     icon: "⚡",
     image: "https://upload.wikimedia.org/wikipedia/commons/1/1b/Nietzsche187a.jpg",
     files: [
-      { name: "Análisis del texto Nietzsche 2025", path: "Análisis del texto Nietzsche 2025.pdf" },
-      { name: "Contextualización filosófica Nietzsche", path: "Contextualización filosófica Nietzsche.pdf" },
-      { name: "Disertación Nietzsche", path: "Disertación Nietzsche.pdf" },
-      { name: "Tema de Nietzsche en 7 folios", path: "Tema de Nietzsche en 7 folios.pdf" },
-      { name: "Tema Nietzsche 2025 en dos folios", path: "Tema Nietzsche 2025 en dos folios.pdf" },
-      { name: "Texto Nietzsche PAU 2025", path: "Texto Nietzsche Pau 2025.pdf" },
+      { section: "Análisis del texto", name: "Análisis del texto Nietzsche 2025", path: "Análisis del texto Nietzsche 2025.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización filosófica Nietzsche", path: "Contextualización filosófica Nietzsche.pdf" },
+      { section: "Disertaciones", name: "Disertación Nietzsche", path: "Disertación Nietzsche.pdf" },
+      { section: "Tema", name: "Tema de Nietzsche en 7 folios", path: "Tema de Nietzsche en 7 folios.pdf" },
+      { section: "Tema", name: "Tema Nietzsche 2025 en dos folios", path: "Tema Nietzsche 2025 en dos folios.pdf" },
+      { section: "Análisis del texto", name: "Texto Nietzsche PAU 2025", path: "Texto Nietzsche Pau 2025.pdf" },
     ]
   },
   {
@@ -1182,11 +1183,11 @@ const authors = [
     icon: "🌅",
     image: "ortega.jpg",
     files: [
-      { name: "Análisis del texto de Ortega y Gasset", path: "Análisis del texto de Ortega y Gasset.pdf" },
-      { name: "Contextualización filosófica de Ortega y Gasset", path: "Contextualización filosófica de Ortega y Gasset subida.pdf" },
-      { name: "Disertación José Ortega y Gasset", path: "Disertación José Ortega y Gasset.pdf" },
-      { name: "Tema de Ortega en 2 folios", path: "Tema de Ortega en 2 folios.pdf" },
-      { name: "Tema de Ortega en 4 folios", path: "Tema de Ortega en 4 folios.pdf" },
+      { section: "Análisis del texto", name: "Análisis del texto de Ortega y Gasset", path: "Análisis del texto de Ortega y Gasset.pdf" },
+      { section: "Contextualización filosófica", name: "Contextualización filosófica de Ortega y Gasset", path: "Contextualización filosófica de Ortega y Gasset subida.pdf" },
+      { section: "Disertaciones", name: "Disertación José Ortega y Gasset", path: "Disertación José Ortega y Gasset.pdf" },
+      { section: "Tema", name: "Tema de Ortega en 2 folios", path: "Tema de Ortega en 2 folios.pdf" },
+      { section: "Tema", name: "Tema de Ortega en 4 folios", path: "Tema de Ortega en 4 folios.pdf" },
     ]
   }
 ];
@@ -1194,6 +1195,8 @@ const authors = [
 // ══════════════════════════════════════════════════════════════════
 //  No necesitas tocar nada debajo de esta línea
 // ══════════════════════════════════════════════════════════════════
+
+const SECTIONS = ["Análisis del texto", "Contextualización filosófica", "Tema", "Disertaciones", "Presentaciones"];
 
 const pdfSVG = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>`;
 
@@ -1224,17 +1227,9 @@ function openAuthor(index) {
   document.getElementById('authorPageTitle').textContent = author.name;
   const filesList = document.getElementById('filesList');
 
-  if (author.files.length === 0) {
-    filesList.innerHTML = `
-      <div class="empty-state">
-        <div class="empty-state-icon">📂</div>
-        <p>Aún no hay documentos configurados para este autor.<br>
-        Edita el archivo <code>index.html</code> para añadir los PDFs.</p>
-      </div>
-    `;
-  } else {
-    filesList.innerHTML = author.files.map((file, i) => `
-      ${file.section && file.section !== (author.files[i-1] || {}).section ? `<h3 class="files-section">${file.section}</h3>` : ''}
+  filesList.innerHTML = SECTIONS.map(section => {
+    const files = author.files.filter(file => file.section === section);
+    const items = files.map(file => `
       <div class="file-item">
         <div class="file-icon">${pdfSVG}</div>
         <div class="file-info">
@@ -1255,7 +1250,9 @@ function openAuthor(index) {
         </div>
       </div>
     `).join('');
-  }
+    return `<h3 class="files-section">${section}</h3>` +
+      (items || '<p class="files-empty">Próximamente.</p>');
+  }).join('');
 
   document.getElementById('authorPage').classList.add('active');
   document.body.style.overflow = 'hidden';
